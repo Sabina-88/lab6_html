@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #8b5cf6;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6d36f0;
+}
+
+.link {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    color: #6d36f0;
+    font-weight: bold;
+}
+
+.accordion {
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+.accordion-item {
+    border: 2px solid #333;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    background: #d299ef;
+    padding: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.accordion-header:hover {
+    background: #c07be5;
+}
+
+.accordion-body {
+    display: none;
+    padding: 15px;
+    background: #f4e4ff;
+    line-height: 1.5;
+}
+
+/* Відкритий елемент */
+.accordion-item.open .accordion-body {
+    display: block;
+}

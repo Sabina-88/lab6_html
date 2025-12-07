@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Перегляд елементів</title>
+  <link rel="stylesheet" href="style-grid.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Верхній блок -->
+    <header class="block b1">
+      <nav class="menu">
+        <a href="index.html">Головна</a>
+        <a href="page1_add.html">Додати</a>
+        <a href="page2_view.html">Перегляд</a>
+      </nav>
+      <div class="logo-box">Hello World!</div>
+    </header>
+
+    <!-- Ліва колонка -->
+    <div class="left">
+      <aside class="block b2">
+        <h3>Про мене</h3>
+        <p>Я дуже люблю фантастику і пригоди.</p>
+      </aside>
+      <aside class="block b5">Ваші додані елементи 👇</aside>
+    </div>
+
+    <!-- Центральний блок (ТУТ ВИВОДИТЬСЯ СПИСОК) -->
+    <main class="block b3">
+      <h2>Список елементів</h2>
+
+      <div id="accordionContainer" class="accordion">
+        <!-- JS вставить елементи -->
+      </div>
+    </main>
+
+    <!-- Права колонка -->
+    <aside class="block b4">
+      <h3>Порада</h3>
+      <p>Дані оновлюються кожні 3 секунди.</p>
+    </aside>
+
+    <footer class="block b6">
+      <div class="y-box">Goodbye World!</div>
+    </footer>
+
+  </div>
+
+  <script src="js/page2.js"></script>
+</body>
+</html>
